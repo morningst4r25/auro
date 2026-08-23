@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Undangan Digital — Nama A & Nama B</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1 class="couple">Nama A & Nama B</h1>
+      <p class="subtitle">Dengan hormat mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara pernikahan kami</p>
+      <div class="date-time">Sabtu, 10 Oktober 2026 — 10:00 WIB</div>
+      <div id="countdown" class="countdown">
+        <div><span id="days">00</span><small>Hari</small></div>
+        <div><span id="hours">00</span><small>Jam</small></div>
+        <div><span id="minutes">00</span><small>Menit</small></div>
+        <div><span id="seconds">00</span><small>Detik</small></div>
+      </div>
+
+      <div class="actions">
+        <button id="rsvpBtn" class="btn primary">Konfirmasi Kehadiran</button>
+        <div class="share">
+          <a id="waShare" class="btn" target="_blank" rel="noopener">Share WhatsApp</a>
+          <a id="fbShare" class="btn" target="_blank" rel="noopener">Share Facebook</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container content">
+    <section class="info">
+      <h2>Detail Acara</h2>
+      <p><strong>Lokasi:</strong> Gedung Serba Guna, Jl. Contoh No.1, Kota</p>
+      <p><strong>Waktu:</strong> Sabtu, 10 Oktober 2026 — 10:00</p>
+      <p><strong>Dress code:</strong> Formal</p>
+    </section>
+
+    <section class="map">
+      <h3>Lokasi</h3>
+      <!-- Ganti src dengan embed map Anda atau gambar lokasi -->
+      <iframe
+        src="https://www.google.com/maps?q=Monas&output=embed"
+        loading="lazy"
+        title="Lokasi Acara"
+      ></iframe>
+    </section>
+
+    <section class="guests">
+      <h3>Daftar Konfirmasi</h3>
+      <ul id="guestList" class="guest-list">
+        <!-- Diisi oleh JS -->
+      </ul>
+    </section>
+  </main>
+
+  <!-- Modal RSVP -->
+  <div id="rsvpModal" class="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button id="closeModal" class="close" aria-label="Tutup">&times;</button>
+      <h3>Konfirmasi Kehadiran</h3>
+      <form id="rsvpForm">
+        <label>
+          Nama lengkap
+          <input type="text" id="guestName" required placeholder="Contoh: Budi Santoso">
+        </label>
+        <label>
+          Jumlah tamu
+          <input type="number" id="guestCount" min="1" value="1" required>
+        </label>
+        <label>
+          Pesan / Doa (opsional)
+          <textarea id="guestMessage" rows="3" placeholder="Selamat.."></textarea>
+        </label>
+        <div class="modal-actions">
+          <button type="submit" class="btn primary">Kirim</button>
+          <button type="button" id="cancelBtn" class="btn">Batal</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <small>© 2026 Nama A & Nama B — Undangan Digital</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
