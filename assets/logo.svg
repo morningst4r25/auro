@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 268 64" width="268" height="64" role="img" aria-label="AURO Coffee and Roastery">
+  <g fill="none" stroke="#14110F" stroke-width="1.1">
+    <circle cx="32" cy="32" r="30"/>
+  </g>
+  <g transform="rotate(-32 32 32)" fill="none" stroke="#14110F" stroke-width="1.6" stroke-linecap="round">
+    <ellipse cx="32" cy="32" rx="10.5" ry="15.5"/>
+    <path d="M32 17.2c-4.6 6.2 4.6 21 0 29.6"/>
+  </g>
+  <g fill="#14110F" font-family="Georgia, 'Times New Roman', serif">
+    <text x="78" y="35" font-size="25" letter-spacing="10">AURO</text>
+    <text x="79" y="52" font-size="7.5" letter-spacing="4.1" fill="#8A7A6C">COFFEE &amp; ROASTERY</text>
+  </g>
+</svg>

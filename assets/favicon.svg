@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="AURO">
+  <rect width="64" height="64" rx="14" fill="#1B1512"/>
+  <g transform="rotate(-32 32 32)" fill="none" stroke="#F6F2EB" stroke-width="2.6" stroke-linecap="round">
+    <ellipse cx="32" cy="32" rx="12" ry="17"/>
+    <path d="M32 15.4c-5 6.8 5 21.8 0 32.6"/>
+  </g>
+</svg>

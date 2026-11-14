@@ -1,93 +1,541 @@
-<!doctype html>
-<html lang="id">
+<!DOCTYPE html>
+<html lang="id" class="no-js">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Undangan Digital — Nama A & Nama B</title>
-  <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURO — Coffee &amp; Roastery, Rantauprapat</title>
+<meta name="description" content="AURO — kedai kopi premium minimalis di Rantauprapat. Single origin panggangan batch kecil, manual brew bar, dan pastry harian.">
+<meta name="theme-color" content="#F6F2EB">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AURO — Coffee &amp; Roastery">
+<meta name="twitter:description" content="Kopi single origin, ruang yang tenang. Rantauprapat — sejak 2019.">
+<meta property="og:title" content="AURO — Coffee &amp; Roastery">
+<meta property="og:description" content="Kopi single origin, ruang yang tenang. Rantauprapat — sejak 2019.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero-brewing.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "AURO",
+  "description": "Kedai kopi premium minimalis di Rantauprapat, Sumatra Utara.",
+  "telephone": "+6282287042445",
+  "email": "auro@coffee.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jl. WR Supratman No. 123",
+    "addressLocality": "Rantauprapat",
+    "addressRegion": "Sumatra Utara",
+    "addressCountry": "ID"
+  },
+  "openingHours": "Mo-Su 07:00-22:00",
+  "priceRange": "Rp 20000 - Rp 40000"
+}
+</script>
 </head>
 <body>
-  <header class="hero">
-    <div class="container">
-      <h1 class="couple">Nama A & Nama B</h1>
-      <p class="subtitle">Dengan hormat mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara pernikahan kami</p>
-      <div class="date-time">Sabtu, 10 Oktober 2026 — 10:00 WIB</div>
-      <div id="countdown" class="countdown">
-        <div><span id="days">00</span><small>Hari</small></div>
-        <div><span id="hours">00</span><small>Jam</small></div>
-        <div><span id="minutes">00</span><small>Menit</small></div>
-        <div><span id="seconds">00</span><small>Detik</small></div>
-      </div>
 
-      <div class="actions">
-        <button id="rsvpBtn" class="btn primary">Konfirmasi Kehadiran</button>
-        <div class="share">
-          <a id="waShare" class="btn" target="_blank" rel="noopener">Share WhatsApp</a>
-          <a id="fbShare" class="btn" target="_blank" rel="noopener">Share Facebook</a>
-        </div>
+<a class="skip-link" href="#main">Lewati ke konten</a>
+
+<header class="site-header" id="header">
+  <div class="site-header__inner">
+    <a class="brand" href="#top" aria-label="AURO — kembali ke atas">
+      <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29.4"/>
+        <g transform="rotate(-32 32 32)">
+          <ellipse cx="32" cy="32" rx="10.5" ry="15.5"/>
+          <path d="M32 17.2c-4.6 6.2 4.6 21 0 29.6"/>
+        </g>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">AURO</span>
+        <span class="brand__sub">Coffee &amp; Roastery</span>
+      </span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#ruang">Ruang</a>
+      <a href="#menu">Menu</a>
+      <a href="#kunjungi">Kunjungi</a>
+      <a class="nav__cta" href="#reservasi">Reservasi meja</a>
+    </nav>
+
+    <a class="btn btn--line header-cta" href="#reservasi">Reservasi</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Buka menu navigasi">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero__media">
+      <img src="assets/img/hero-brewing.jpg" width="1400" height="933" alt="Barista menuangkan air panas perlahan ke dripper V60 di bar manual brew" fetchpriority="high">
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__inner container">
+      <p class="eyebrow eyebrow--light" id="hero-eyebrow">Rantauprapat — sejak 2019</p>
+      <h1 class="hero__title" id="hero-title">Ketelitian dalam<br><em>setiap</em> cangkir.</h1>
+      <p class="hero__sub" id="hero-sub">Kami memanggang biji single origin dalam batch kecil, lalu menyeduhnya perlahan. Karena rasa terbaik tidak pernah terburu-buru.</p>
+      <div class="hero__actions">
+        <a class="btn btn--fill-light" href="#menu">Lihat menu</a>
+        <a class="btn btn--line-light" href="#kunjungi">Kunjungi kami</a>
       </div>
     </div>
-  </header>
 
-  <main class="container content">
-    <section class="info">
-      <h2>Detail Acara</h2>
-      <p><strong>Lokasi:</strong> Gedung Serba Guna, Jl. Contoh No.1, Kota</p>
-      <p><strong>Waktu:</strong> Sabtu, 10 Oktober 2026 — 10:00</p>
-      <p><strong>Dress code:</strong> Formal</p>
-    </section>
+    <div class="hero__foot container">
+      <p id="hero-foot-address">Jl. WR Supratman No. 123 — Rantauprapat</p>
+      <p class="hero__foot-mid" id="hero-foot-hours">Buka setiap hari · 07.00 — 22.00</p>
+      <span class="hero__scroll" aria-hidden="true"><span></span></span>
+    </div>
+  </section>
 
-    <section class="map">
-      <h3>Lokasi</h3>
-      <!-- Ganti src dengan embed map Anda atau gambar lokasi -->
-      <iframe
-        src="https://www.google.com/maps?q=Monas&output=embed"
-        loading="lazy"
-        title="Lokasi Acara"
-      ></iframe>
-    </section>
-
-    <section class="guests">
-      <h3>Daftar Konfirmasi</h3>
-      <ul id="guestList" class="guest-list">
-        <!-- Diisi oleh JS -->
-      </ul>
-    </section>
-  </main>
-
-  <!-- Modal RSVP -->
-  <div id="rsvpModal" class="modal" aria-hidden="true">
-    <div class="modal-dialog" role="dialog" aria-modal="true">
-      <button id="closeModal" class="close" aria-label="Tutup">&times;</button>
-      <h3>Konfirmasi Kehadiran</h3>
-      <form id="rsvpForm">
-        <label>
-          Nama lengkap
-          <input type="text" id="guestName" required placeholder="Contoh: Budi Santoso">
-        </label>
-        <label>
-          Jumlah tamu
-          <input type="number" id="guestCount" min="1" value="1" required>
-        </label>
-        <label>
-          Pesan / Doa (opsional)
-          <textarea id="guestMessage" rows="3" placeholder="Selamat.."></textarea>
-        </label>
-        <div class="modal-actions">
-          <button type="submit" class="btn primary">Kirim</button>
-          <button type="button" id="cancelBtn" class="btn">Batal</button>
-        </div>
-      </form>
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <div class="ticker__group">
+        <span>Single origin</span><span>Small batch roasting</span><span>Manual brew bar</span><span>Pastry harian</span><span>Rantauprapat</span>
+      </div>
+      <div class="ticker__group">
+        <span>Single origin</span><span>Small batch roasting</span><span>Manual brew bar</span><span>Pastry harian</span><span>Rantauprapat</span>
+      </div>
     </div>
   </div>
 
-  <footer class="footer">
-    <div class="container">
-      <small>© 2026 Nama A & Nama B — Undangan Digital</small>
-    </div>
-  </footer>
+  <!-- ABOUT -->
+  <section class="section" id="tentang">
+    <div class="container split">
+      <div class="split__media" data-reveal>
+        <figure class="frame frame--portrait">
+          <img src="assets/img/mood-toast.jpg" width="1400" height="933" alt="Tiga tangan mengangkat cangkir kopi dengan latte art, berbagi momen di meja kayu" loading="lazy" decoding="async">
+        </figure>
+      </div>
+      <div class="split__body">
+        <p class="eyebrow" data-reveal id="about-eyebrow">Filosofi</p>
+        <h2 class="h2" data-reveal style="--d:60ms" id="about-title">Sebuah ruang untuk melambat.</h2>
+        <p class="lede" data-reveal style="--d:120ms" id="about-lede">Kopi yang baik hanya butuh tiga hal: biji yang jujur, tangan yang terlatih, dan waktu.</p>
+        <div class="prose" data-reveal style="--d:180ms" id="about-prose">
+          <p>Berawal dari sebuah kedai kecil di Rantauprapat pada 2019, AURO lahir dari keyakinan sederhana itu. Kami bekerja langsung dengan petani di Gayo, Sidikalang, dan Kintamani — memilih lot kecil, memanggangnya sendiri setiap pekan, lalu menyeduhnya satu per satu di bar.</p>
+          <p>Tidak ada mesin otomatis di sini. Setiap resep dicatat, diuji, dan disesuaikan sepanjang musim panen. Hasilnya adalah cangkir yang konsisten, tetapi tidak pernah seragam.</p>
+        </div>
 
-  <script src="script.js"></script>
+        <dl class="stats" data-reveal style="--d:240ms" id="stats">
+          <div><dt>2019</dt><dd>Berdiri di Rantauprapat</dd></div>
+          <div><dt>8</dt><dd>Single origin aktif</dd></div>
+          <div><dt>20 kg</dt><dd>Panggangan per pekan</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values">
+    <div class="container">
+      <div class="values__head">
+        <p class="eyebrow eyebrow--light" data-reveal>Cara kami bekerja</p>
+        <h2 class="h2 h2--light" data-reveal style="--d:60ms">Sedikit, tetapi dikerjakan<br>sepenuhnya.</h2>
+      </div>
+      <div class="values__grid">
+        <article class="value" data-reveal style="--d:80ms">
+          <span class="value__num">01</span>
+          <h3>Roastery sendiri</h3>
+          <p>Biji dipanggang di tempat setiap Selasa dan Jumat — tidak pernah lebih tua dari 14 hari saat sampai di cangkir Anda.</p>
+        </article>
+        <article class="value" data-reveal style="--d:160ms">
+          <span class="value__num">02</span>
+          <h3>Manual brew bar</h3>
+          <p>V60, Chemex, dan syphon dikerjakan manual oleh barista kami. Satu cangkir, satu perhatian penuh.</p>
+        </article>
+        <article class="value" data-reveal style="--d:240ms">
+          <span class="value__num">03</span>
+          <h3>Dapur kecil</h3>
+          <p>Pastry dan roti dipanggang setiap pagi. Tidak ada yang disimpan untuk dijual besok.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section" id="ruang">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow" data-reveal id="gallery-eyebrow">Ruang</p>
+          <h2 class="h2" data-reveal style="--d:60ms" id="gallery-title">Cahaya pagi, kayu tua,<br>dan aroma biji baru.</h2>
+        </div>
+        <p class="section-head__note" data-reveal style="--d:120ms" id="gallery-note">Dua lantai, satu bar terbuka, dan sudut jendela yang selalu diperebutkan. Klik foto untuk memperbesar.</p>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <figure class="gallery__item ga" data-reveal>
+          <button class="gallery__open" type="button" aria-label="Perbesar foto: Bar &amp; papan menu">
+            <img src="assets/img/gallery-chalkboard.jpg" width="1400" height="960" alt="Interior kedai dengan papan menu kapur, kursi rotan, dan tanaman hijau" loading="lazy" decoding="async">
+            <span class="gallery__cap">Bar &amp; papan menu</span>
+          </button>
+        </figure>
+        <figure class="gallery__item gb" data-reveal style="--d:80ms">
+          <button class="gallery__open" type="button" aria-label="Perbesar foto: Ruang utama">
+            <img src="assets/img/gallery-wide.jpg" width="1400" height="933" alt="Ruang utama kedai dengan meja kayu panjang dan lampu gantung" loading="lazy" decoding="async">
+            <span class="gallery__cap">Ruang utama</span>
+          </button>
+        </figure>
+        <figure class="gallery__item gc" data-reveal style="--d:160ms">
+          <button class="gallery__open" type="button" aria-label="Perbesar foto: Lampu gantung">
+            <img src="assets/img/gallery-sign.jpg" width="1400" height="925" alt="Lampu gantung hijau dan papan bertuliskan CAFE" loading="lazy" decoding="async">
+            <span class="gallery__cap">Lampu gantung</span>
+          </button>
+        </figure>
+        <figure class="gallery__item gd" data-reveal style="--d:60ms">
+          <button class="gallery__open" type="button" aria-label="Perbesar foto: Bar manual brew">
+            <img src="assets/img/gallery-bar.jpg" width="1400" height="788" alt="Bar kopi dengan mesin espresso, grinder, dan rak biji kopi" loading="lazy" decoding="async">
+            <span class="gallery__cap">Bar manual brew</span>
+          </button>
+        </figure>
+        <figure class="gallery__item ge" data-reveal style="--d:140ms">
+          <button class="gallery__open" type="button" aria-label="Perbesar foto: Meja jendela">
+            <img src="assets/img/gallery-greenhouse.jpg" width="1400" height="933" alt="Meja bundar dengan french press di dekat jendela kaca dan tanaman" loading="lazy" decoding="async">
+            <span class="gallery__cap">Meja jendela</span>
+          </button>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote">
+    <div class="quote__bg" aria-hidden="true"></div>
+    <div class="container">
+      <blockquote data-reveal>
+        <p id="quote-text">“Kami tidak menjual kopi cepat. Kami menjual sepuluh menit pertama hari Anda.”</p>
+        <cite id="quote-cite">AURO — Pendiri &amp; Roaster</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section section--menu" id="menu">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow" data-reveal id="menu-eyebrow">Menu</p>
+          <h2 class="h2" data-reveal style="--d:60ms" id="menu-title">Dipilih dengan saksama,<br>disajikan tanpa tergesa.</h2>
+        </div>
+        <p class="section-head__note" data-reveal style="--d:120ms">Sajian inti yang berganti mengikuti musim panen. Tanyakan pada barista untuk rekomendasi hari ini.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Saring menu" data-reveal>
+        <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+        <button class="filter" type="button" data-filter="coffee" aria-pressed="false">Coffee</button>
+        <button class="filter" type="button" data-filter="cold" aria-pressed="false">Iced &amp; Cold</button>
+        <button class="filter" type="button" data-filter="noncoffee" aria-pressed="false">Non-Coffee</button>
+        <button class="filter" type="button" data-filter="pastry" aria-pressed="false">Pastry &amp; Bites</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+
+        <article class="menu-card" data-cat="coffee">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-flat-white.jpg" width="900" height="503" alt="Flat white dengan latte art daun di cangkir putih" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Flat White</h3><span class="price">Rp 30.000</span></div>
+            <p>Double ristretto, susu segar, tekstur beludru.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="coffee">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-latte.jpg" width="599" height="900" alt="Tiga cangkir caffè latte dengan latte art di atas meja kayu" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Caffè Latte</h3><span class="price">Rp 28.000</span></div>
+            <p>House blend, susu steamed, sentuhan karamel.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="coffee">
+          <figure class="menu-card__media">
+            <img src="assets/img/hero-brewing.jpg" width="1400" height="933" alt="Proses menyeduh kopi pour over dengan ketel gooseneck" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>V60 Pour Over</h3><span class="price">Rp 35.000</span></div>
+            <p>Single origin pilihan, diseduh manual tiga menit.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="coffee">
+          <figure class="menu-card__media">
+            <img src="assets/img/about-portafilter.jpg" width="1066" height="1600" alt="Portafilter berisi kopi bubuk, biji kopi, dan espresso" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Espresso</h3><span class="price">Rp 22.000</span></div>
+            <p>Delapan belas gram, dua puluh delapan detik.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="cold">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-iced-latte.jpg" width="599" height="900" alt="Iced latte dalam gelas kaca dengan es batu" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Iced Latte</h3><span class="price">Rp 30.000</span></div>
+            <p>Espresso, susu dingin, es batu kristal.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="cold">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-cold-brew.jpg" width="900" height="601" alt="Cold brew dengan susu dituang di atas es dalam gelas tinggi" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Cold Brew 18H</h3><span class="price">Rp 32.000</span></div>
+            <p>Diseduh dingin delapan belas jam, rendah asam.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="cold">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-tonic.jpg" width="900" height="601" alt="Espresso tonic dengan es batu dan kulit jeruk di gelas" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Espresso Tonic</h3><span class="price">Rp 35.000</span></div>
+            <p>Espresso, tonic, kulit jeruk mandarin.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="noncoffee">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-matcha.jpg" width="900" height="599" alt="Matcha latte dengan latte art daun di cangkir putih" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Matcha Latte</h3><span class="price">Rp 33.000</span></div>
+            <p>Matcha Uji ceremonial grade, susu oat.</p>
+          </div>
+        </article>
+
+        <article class="menu-card menu-card--flat" data-cat="noncoffee">
+          <div class="flat">
+            <div>
+              <p class="flat__eyebrow">Juga tersedia</p>
+              <h3 class="flat__title">Teh &amp; Cokelat</h3>
+            </div>
+            <ul class="flat__list">
+              <li><span>Gyokuro</span><span>32.000</span></li>
+              <li><span>Hojicha</span><span>28.000</span></li>
+              <li><span>Earl Grey</span><span>26.000</span></li>
+              <li><span>Dark Chocolate</span><span>32.000</span></li>
+            </ul>
+            <p class="flat__note">Diseduh per cangkir, tanpa sirup.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="pastry">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-croissant.jpg" width="900" height="720" alt="Croissant mentega dengan taburan gula halus" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Butter Croissant</h3><span class="price">Rp 24.000</span></div>
+            <p>Butter Prancis, dipanggang dua kali setiap pagi.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="pastry">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-cake.jpg" width="900" height="662" alt="Chocolate fudge cake dengan ganache cokelat" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Chocolate Fudge</h3><span class="price">Rp 32.000</span></div>
+            <p>Cokelat 70%, ganache pekat, garam laut.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="pastry">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-cookie.jpg" width="719" height="900" alt="Sea salt chocolate chip cookie dengan cokelat leleh" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Sea Salt Cookie</h3><span class="price">Rp 20.000</span></div>
+            <p>Brown butter, dark chocolate, garam Maldon.</p>
+          </div>
+        </article>
+
+        <article class="menu-card" data-cat="pastry">
+          <figure class="menu-card__media">
+            <img src="assets/img/menu-sandwich.jpg" width="900" height="900" alt="Dua chicken sandwich dengan selada dan tomat di piring" loading="lazy" decoding="async">
+          </figure>
+          <div class="menu-card__body">
+            <div class="menu-card__row"><h3>Chicken Sandwich</h3><span class="price">Rp 40.000</span></div>
+            <p>Sourdough, ayam panggang, selada, aioli.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="menu-note" data-reveal id="menu-note">Harga belum termasuk pajak. Menu dapat berubah mengikuti musim panen.</p>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="section section--visit" id="kunjungi">
+    <div class="container visit">
+      <div class="visit__body">
+        <p class="eyebrow" data-reveal id="visit-eyebrow">Kunjungi</p>
+        <h2 class="h2" data-reveal style="--d:60ms" id="visit-title">Datang, duduk,<br>tinggal lebih lama.</h2>
+
+        <div class="visit__rows">
+          <div class="visit__row" data-reveal>
+            <span class="visit__label">Alamat</span>
+            <p id="visit-address">Jl. WR Supratman No. 123<br>Rantauprapat, Labuhanbatu, Sumatra Utara</p>
+          </div>
+          <div class="visit__row" data-reveal>
+            <span class="visit__label">Jam buka</span>
+            <ul class="hours" id="visit-hours">
+              <li><span>Setiap hari</span><span>07.00 — 22.00</span></li>
+            </ul>
+          </div>
+          <div class="visit__row" data-reveal>
+            <span class="visit__label">Reservasi</span>
+            <p id="visit-contact"><a href="tel:+6282287042445">+62 822 8704 2445</a><br><a href="mailto:auro@coffee.com">auro@coffee.com</a></p>
+          </div>
+          <div class="visit__row" data-reveal>
+            <span class="visit__label">Catatan</span>
+            <p id="visit-note">Parkir tersedia di belakang gedung. Ramah hewan peliharaan di area teras.</p>
+          </div>
+        </div>
+      </div>
+
+      <figure class="visit__media" data-reveal style="--d:120ms">
+        <img src="assets/img/gallery-greenhouse.jpg" width="1400" height="933" alt="Meja kayu bundar dekat jendela dengan french press dan cangkir kopi" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="reserve" id="reservasi">
+    <div class="container reserve__inner">
+      <div class="reserve__intro">
+        <p class="eyebrow eyebrow--light" data-reveal id="reserve-eyebrow">Reservasi</p>
+        <h2 class="h2 h2--light" data-reveal style="--d:60ms" id="reserve-title">Simpan sebuah meja.</h2>
+        <p class="reserve__text" data-reveal style="--d:120ms" id="reserve-text">Untuk rombongan lebih dari enam orang atau acara privat, hubungi kami langsung. Kami membalas dalam satu hari kerja.</p>
+        <p class="reserve__meta" data-reveal style="--d:180ms" id="reserve-meta">Rantauprapat, Sumatra Utara<br>+62 822 8704 2445</p>
+      </div>
+
+      <form class="reserve-form" id="reserve-form" novalidate>
+        <div class="field">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama lengkap" required>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="tamu">Jumlah tamu</label>
+            <select id="tamu" name="tamu" required>
+              <option value="1">1 orang</option>
+              <option value="2" selected>2 orang</option>
+              <option value="3">3 orang</option>
+              <option value="4">4 orang</option>
+              <option value="5">5 orang</option>
+              <option value="6">6 orang</option>
+              <option value="7">Lebih dari 6</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tanggal">Tanggal</label>
+            <input id="tanggal" name="tanggal" type="date" required>
+          </div>
+        </div>
+        <div class="field-grid">
+          <div class="field">
+            <label for="jam">Jam</label>
+            <input id="jam" name="jam" type="time" min="07:00" max="22:00" value="10:00" required>
+          </div>
+          <div class="field">
+            <label for="telepon">Telepon</label>
+            <input id="telepon" name="telepon" type="tel" autocomplete="tel" placeholder="08xx xxxx xxxx" required>
+          </div>
+        </div>
+        <button class="btn btn--fill-light btn--block" type="submit">Kirim permintaan</button>
+        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        <p class="reserve-form__note">Situs simulasi — tidak ada data yang dikirim atau disimpan.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <svg class="brand__mark brand__mark--light" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <circle cx="32" cy="32" r="29.4"/>
+          <g transform="rotate(-32 32 32)">
+            <ellipse cx="32" cy="32" rx="10.5" ry="15.5"/>
+            <path d="M32 17.2c-4.6 6.2 4.6 21 0 29.6"/>
+          </g>
+        </svg>
+        <p class="footer__tagline" id="footer-tagline">Kopi yang jujur,<br>ruang yang tenang.</p>
+      </div>
+
+      <nav class="footer__col" aria-label="Navigasi footer">
+        <h3>Jelajahi</h3>
+        <a href="#tentang">Tentang</a>
+        <a href="#ruang">Ruang</a>
+        <a href="#menu">Menu</a>
+        <a href="#kunjungi">Kunjungi</a>
+      </nav>
+
+      <div class="footer__col">
+        <h3>Kontak</h3>
+        <a href="tel:+6282287042445">+62 822 8704 2445</a>
+        <a href="mailto:auro@coffee.com">auro@coffee.com</a>
+        <p>Jl. WR Supratman No. 123<br>Rantauprapat</p>
+      </div>
+
+      <div class="footer__col footer__col--news">
+        <h3>Kabar musiman</h3>
+        <p>Rilis biji baru dan jadwal cupping, sekali sebulan.</p>
+        <form class="newsletter" id="newsletter">
+          <label class="sr-only" for="email">Alamat email</label>
+          <input id="email" name="email" type="email" placeholder="Email Anda" required>
+          <button type="submit" aria-label="Berlangganan">→</button>
+        </form>
+        <p class="newsletter__status" id="newsletter-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p id="footer-copyright">© <span id="year">2026</span> AURO Coffee &amp; Roastery</p>
+      <p>Instagram · WhatsApp · Spotify</p>
+      <p class="footer__fine" id="footer-fine">Situs simulasi. Foto: Unsplash. Logo &amp; tata letak dibuat khusus.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto" hidden>
+  <button class="lightbox__close" type="button" aria-label="Tutup galeri">Tutup</button>
+  <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto sebelumnya">←</button>
+  <figure class="lightbox__figure">
+    <img id="lightbox-img" alt="">
+    <figcaption id="lightbox-cap"></figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Foto berikutnya">→</button>
+  <p class="lightbox__count" id="lightbox-count"></p>
+</div>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/content.js" defer></script>
 </body>
 </html>
